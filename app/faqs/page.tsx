@@ -7,12 +7,12 @@ export const revalidate = 0
 export const metadata: Metadata = {
   title: 'FAQ Hub · Frequently Asked Questions',
   description:
-    'Browse comprehensive answers about INFERENCE Lab research services, AI Builder program, Applied AI Engineering fellowship, admissions, and tuition.',
+    'Browse comprehensive answers about INFERENCE Lab research services, AI Builder (5.5 Mo), Applied AI Fast-Track (7 Mo), Applied AI Engineering (12.5 Mo), admissions, and tuition.',
   alternates: { canonical: 'https://www.inference-lab.org/faqs' },
   openGraph: {
     title: 'FAQ Hub · Frequently Asked Questions · INFERENCE Lab',
     description:
-      'Browse comprehensive answers about INFERENCE Lab research services, AI Builder program, Applied AI Engineering fellowship, admissions, and tuition.',
+      'Browse comprehensive answers about INFERENCE Lab research services, AI Builder (5.5 Mo), Applied AI Fast-Track (7 Mo), Applied AI Engineering (12.5 Mo), admissions, and tuition.',
     url: 'https://www.inference-lab.org/faqs',
     type: 'website',
   },
@@ -124,7 +124,7 @@ const allDocxFaqs: FaqItem[] = [
     category: 'Programs & Education',
     question: 'What programs does INFERENCE Lab offer?',
     answer:
-      'We currently offer two structured programs: 1) The AI Builder Program (5.5 Months, beginner-friendly, project-driven software and product building), and 2) The Applied AI Engineering Program (12.5 Months, comprehensive AI systems engineering from Python and data pipelines to production LLM engineering and MLOps).',
+      'We currently offer three structured, project-driven programs: 1) AI Builder Program (5.5 Months, beginner-friendly product building from zero coding experience), 2) Applied AI Engineering — Fast-Track (7 Months, accelerated 6-phase AI systems engineering at PKR 5,000/month), and 3) Applied AI Engineering Program (12.5 Months, comprehensive deep-dive into Python, data, ML, deep learning, NLP, LLM engineering, and MLOps).',
   },
   {
     id: 'faq-pr-2',
@@ -136,9 +136,9 @@ const allDocxFaqs: FaqItem[] = [
   {
     id: 'faq-pr-3',
     category: 'Programs & Education',
-    question: 'Who should enroll in the Applied AI Engineering Program?',
+    question: 'Who should enroll in Applied AI Engineering (7-Month Fast-Track vs. 12.5-Month Track)?',
     answer:
-      'The Applied AI Engineering Program is tailored for university students, recent graduates, and software engineers who want to build a deep, rigorous foundation in AI systems engineering, machine learning pipelines, deep learning architectures, and production deployment.',
+      'Both tracks are designed for university students, recent graduates, and software developers with basic Python fundamentals who want to engineer production AI systems. Choose the 7-Month Fast-Track (PKR 5,000/month, PKR 35,000 total) if you want the core industry stack within a shorter, two-semester timeline; choose the 12.5-Month Comprehensive Program (PKR 99,000 total) if you want extended phase duration and deeper exploration across statistics, ORM, sequence modeling, and vector architectures.',
   },
   {
     id: 'faq-pr-4',

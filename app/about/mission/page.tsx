@@ -31,7 +31,7 @@ const tracks = [
   {
     index: '03',
     title: 'Engineering Education',
-    body: 'A structured, deployment-focused curriculum — 6 phases, 12.5 months — from Python fundamentals to deployed AI systems. Graduates leave with real projects on GitHub, not a certificate.',
+    body: 'Structured, deployment-focused tracks — AI Builder (5.5 months), Applied AI Fast-Track (7 months), and Applied AI Engineering (12.5 months) — from Python fundamentals to deployed AI systems. Graduates leave with real projects on GitHub, not just a certificate.',
   },
 ]
 

@@ -13,6 +13,7 @@ export function ProgramHero({
   secondaryText = 'View Program Structure ↓',
   investmentAnchor = '#program-investment',
   investmentText = 'View Fee Structure ↓',
+  shortName,
 }: {
   label: string
   title: string
@@ -24,12 +25,17 @@ export function ProgramHero({
   secondaryText?: string
   investmentAnchor?: string
   investmentText?: string
+  shortName?: string
 }) {
-  const programShortName = title.includes('AI Builder')
-    ? 'AI Builder'
-    : title.includes('Applied AI')
-    ? 'Applied AI'
-    : 'Program'
+  const programShortName =
+    shortName ??
+    (title.includes('AI Builder')
+      ? 'AI Builder'
+      : title.includes('Fast-Track')
+      ? 'Applied AI Fast-Track'
+      : title.includes('Applied AI')
+      ? 'Applied AI'
+      : 'Program')
 
   return (
     <section className="relative overflow-hidden border-b border-border bg-background">

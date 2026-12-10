@@ -418,7 +418,7 @@ export const aiBuilderData: AIBuilderProgramData = {
       'Generative AI Application Builder',
     ],
     nextStepText:
-      'For learners who want deeper machine learning, deep learning, and advanced AI engineering skills, the Applied AI Engineering Program provides a natural next stage.',
+      'For learners who want deeper machine learning, deep learning, and advanced AI engineering skills, both the 7-month Applied AI Engineering — Fast-Track and the 12.5-month Applied AI Engineering Program provide natural next stages.',
   },
   investment: {
     heading: 'Fee Structure & Pricing Guide',
@@ -577,7 +577,7 @@ export const aiBuilderData: AIBuilderProgramData = {
     {
       question: 'Can I continue to Applied AI Engineering later?',
       answer:
-        'Yes. AI Builder can provide a practical foundation for learners who later want to pursue deeper machine learning, deep learning, and advanced AI engineering through the Applied AI Engineering program.',
+        'Yes. AI Builder can provide a practical foundation for learners who later want to pursue deeper machine learning, deep learning, and advanced AI engineering through either the 7-Month Applied AI Fast-Track or the 12.5-Month Applied AI Engineering Program.',
     },
   ],
 }

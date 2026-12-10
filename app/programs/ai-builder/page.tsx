@@ -26,7 +26,7 @@ export const dynamic = 'force-dynamic'
 export const revalidate = 0
 
 export const metadata: Metadata = {
-  title: 'AI Builder Program · INFERENCE Lab',
+  title: 'AI Builder Program',
   description:
     'Build and ship a real AI-powered product. A practical, beginner-friendly program for students, professionals, and curious builders.',
   alternates: { canonical: 'https://www.inference-lab.org/programs/ai-builder' },
@@ -129,7 +129,7 @@ export default function AIBuilderPage() {
           </section>
 
           {/* Section 5: The 6-Phase Journey */}
-          <section id="program-journey" className="space-y-8">
+          <section id="program-journey" className="scroll-mt-24 space-y-8">
             <div>
               <SectionLabel>Curriculum Structure</SectionLabel>
               <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
@@ -260,19 +260,25 @@ export default function AIBuilderPage() {
               <p className="text-xs leading-relaxed text-muted-foreground sm:text-sm">
                 {data.careers.nextStepText}
               </p>
-              <div className="mt-3">
+              <div className="mt-3 flex flex-wrap items-center gap-4">
                 <Link
-                  href="/programs/applied-ai-engineering"
+                  href="/programs/applied-ai-engineering-fast-track"
                   className="inline-flex items-center gap-1.5 font-mono text-xs font-bold uppercase text-brand hover:underline"
                 >
-                  Explore Applied AI Engineering <ArrowRight className="h-3.5 w-3.5" />
+                  Explore 7-Month Fast-Track <ArrowRight className="h-3.5 w-3.5" />
+                </Link>
+                <Link
+                  href="/programs/applied-ai-engineering"
+                  className="inline-flex items-center gap-1.5 font-mono text-xs font-bold uppercase text-foreground hover:text-brand hover:underline"
+                >
+                  Explore 12.5-Month Program <ArrowRight className="h-3.5 w-3.5" />
                 </Link>
               </div>
             </div>
           </section>
 
           {/* Section 10: Investment */}
-          <section id="program-investment" className="space-y-8">
+          <section id="program-investment" className="scroll-mt-24 space-y-8">
             <div>
               <SectionLabel>Tuition &amp; Fees</SectionLabel>
               <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">

@@ -850,10 +850,10 @@ export const defaultInitiatives: InitiativeItem[] = [
     description:
       'Structured, deployment-focused engineering programs. Live weekend mentorship covering software fundamentals, classical ML, Transformers, RAG systems, and MLOps.',
     highlights: [
-      'Applied AI Engineering Program (12.5 Mo)',
+      'Applied AI Engineering (12.5 Mo)',
+      'Applied AI Fast-Track (7 Mo)',
       'AI Builder Program (5.5 Mo)',
-      'Weekly GitHub code deliverables',
-      'Independent capstones per phase',
+      'GitHub PRs & phase capstones',
     ],
     cta: 'Explore Programs',
   },

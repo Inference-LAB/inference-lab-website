@@ -111,8 +111,8 @@ export default function FaqClient({ initialFaqs }: FaqClientProps) {
             </h1>
 
             <p className="mt-6 max-w-2xl text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg">
-              Everything you need to know about INFERENCE Lab&apos;s research services, engineering tracks, AI Builder program,
-              Applied AI Engineering fellowship, and admissions.
+              Everything you need to know about INFERENCE Lab&apos;s research services, engineering tracks, AI Builder,
+              Applied AI Engineering (7-Month Fast-Track &amp; 12.5-Month tracks), and admissions.
             </p>
 
             {/* Search Input */}
