@@ -41,13 +41,7 @@ export interface AppliedAIProgramData {
   label: string
   heroDescription: string
   formUrl: string
-  metadata: {
-    duration: string
-    phasesCount: string
-    format: string
-    mentorship: string
-    cohortSize: string
-  }
+  metadata: Record<string, string>
   whatIs: {
     heading: string
     paragraphs: string[]
@@ -590,6 +584,11 @@ export const appliedAIData: AppliedAIProgramData = {
       question: 'Can AI Builder graduates join this program?',
       answer:
         'Yes. AI Builder can serve as a practical foundation, although students should still meet the programming prerequisites for Applied AI Engineering.',
+    },
+    {
+      question: 'How does the 12.5-month program differ from the 7-month Fast-Track?',
+      answer:
+        'Both tracks follow the same 6-phase AI engineering progression and end with production-deployed capstones. The 12.5-month flagship allocates extra time for deeper statistical theory, SQLAlchemy ORM, extended sequence modeling, Qdrant and multi-step agent memory, and unhurried mastery. The 7-month Fast-Track condenses the core industry stack at a flat PKR 5,000/month pace for learners on a shorter timeline.',
     },
   ],
 }

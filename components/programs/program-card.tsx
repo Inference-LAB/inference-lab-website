@@ -13,6 +13,7 @@ export function ProgramCard({
   formUrl,
   structureHref,
   feeHref,
+  tuitionBadge,
 }: {
   badgeNumber: string
   title: string
@@ -25,9 +26,12 @@ export function ProgramCard({
   formUrl?: string
   structureHref?: string
   feeHref?: string
+  tuitionBadge?: string
 }) {
   const shortName = title.includes('AI Builder')
     ? 'AI Builder'
+    : title.includes('Fast-Track')
+    ? 'Fast-Track'
     : title.includes('Applied AI')
     ? 'Applied AI'
     : 'Program'
@@ -63,6 +67,11 @@ export function ProgramCard({
           <span className="inline-flex items-center rounded-full border border-border bg-background px-3 py-1 font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
             Project-Based
           </span>
+          {tuitionBadge && (
+            <span className="inline-flex items-center rounded-full border border-brand/30 bg-brand/5 px-3 py-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-brand">
+              {tuitionBadge}
+            </span>
+          )}
         </div>
 
         {/* Outcome Box */}

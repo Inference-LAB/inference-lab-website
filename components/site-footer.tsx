@@ -18,7 +18,8 @@ const columns = [
     title: 'Education',
     links: [
       { label: 'AI Builder Program', href: '/programs/ai-builder' },
-      { label: 'Applied AI Engineering', href: '/programs/applied-ai-engineering' },
+      { label: 'Applied AI Fast-Track (7 Mo)', href: '/programs/applied-ai-engineering-fast-track' },
+      { label: 'Applied AI Engineering (12.5 Mo)', href: '/programs/applied-ai-engineering' },
       { label: 'Career Guidance', href: '/education/career-guidance' },
       { label: 'Verify Certificate', href: '/verify' },
     ],

@@ -22,6 +22,7 @@ export function InvestmentTable({
   intro,
   phases,
   totalFee,
+  totalDuration,
   bundleFee,
   bundleDiscountText,
   notes,
@@ -33,6 +34,7 @@ export function InvestmentTable({
   intro: string
   phases: InvestmentPhaseRow[]
   totalFee: string
+  totalDuration?: string
   bundleFee?: string
   bundleDiscountText?: string
   notes?: string[]
@@ -86,17 +88,37 @@ export function InvestmentTable({
               ))}
             </tbody>
             <tfoot>
-              <tr className="border-t-2 border-border bg-muted/40 font-mono text-xs">
-                <td
-                  colSpan={hasWhatYouLearn ? 4 : 3}
-                  className="py-4 pl-6 pr-4 font-bold uppercase tracking-wider text-foreground"
-                >
-                  Phase-by-Phase Total
-                </td>
-                <td className="py-4 pl-4 pr-6 text-right font-bold text-foreground sm:text-sm whitespace-nowrap">
-                  {totalFee}
-                </td>
-              </tr>
+              {totalDuration ? (
+                <tr className="border-t-2 border-border bg-muted/40 font-mono text-xs">
+                  <td
+                    colSpan={hasWhatYouLearn ? 2 : 1}
+                    className="py-4 pl-6 pr-4 font-bold uppercase tracking-wider text-foreground whitespace-nowrap"
+                  >
+                    Phase-by-Phase Total
+                  </td>
+                  <td className="py-4 px-4 font-bold text-foreground whitespace-nowrap">
+                    {totalDuration}
+                  </td>
+                  <td className="py-4 px-4 text-muted-foreground whitespace-nowrap">
+                    —
+                  </td>
+                  <td className="py-4 pl-4 pr-6 text-right font-bold text-foreground sm:text-sm whitespace-nowrap">
+                    {totalFee}
+                  </td>
+                </tr>
+              ) : (
+                <tr className="border-t-2 border-border bg-muted/40 font-mono text-xs">
+                  <td
+                    colSpan={hasWhatYouLearn ? 4 : 3}
+                    className="py-4 pl-6 pr-4 font-bold uppercase tracking-wider text-foreground"
+                  >
+                    Phase-by-Phase Total
+                  </td>
+                  <td className="py-4 pl-4 pr-6 text-right font-bold text-foreground sm:text-sm whitespace-nowrap">
+                    {totalFee}
+                  </td>
+                </tr>
+              )}
               {bundleFee && (
                 <tr className="border-t border-brand/20 bg-brand/10 font-mono text-xs">
                   <td

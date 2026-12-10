@@ -85,6 +85,11 @@ const NAV = [
         href: '/programs/ai-builder',
         description: 'Build and ship real AI-powered products (Beginner)',
       },
+      {
+        label: 'Applied AI — Fast-Track',
+        href: '/programs/applied-ai-engineering-fast-track',
+        description: '7-month accelerated AI engineering track (PKR 5,000/mo)',
+      },
       // {
       //   label: 'Contact Us',
       //   href: `mailto:${siteConfig.email}`,

@@ -36,9 +36,9 @@ export const tracks: Track[] = [
     index: '03',
     title: 'Engineering Education',
     summary:
-      'A structured, deployment-focused curriculum that takes developers from basic Python syntax to deploying production AI systems.',
+      'Structured, deployment-focused programs (5.5, 7, and 12.5 months) that take learners from Python syntax to building and deploying production AI systems.',
     points: [
-      '12.5 months · 6 phases · live coding every week',
+      'AI Builder (5.5 Mo) · Fast-Track (7 Mo) · Full Track (12.5 Mo)',
       'Engineering Fellowship for project-based contribution',
       'Built, deployed, and on GitHub — not certificates',
     ],
